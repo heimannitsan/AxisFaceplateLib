@@ -1,0 +1,18 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: AxisFaceplate
+  Type: ObjectLibraryItem
+  Description: {"LocaleId":"","Text":"A simple faceplate to control an axis using TL program."}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "413472c52ebe204a5ea0a6f76030c1e3"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=ff15225720a97f13b720898f7336b73e
